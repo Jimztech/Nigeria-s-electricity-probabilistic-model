@@ -1,0 +1,176 @@
+{
+ "kappa_peer_quantiles": {
+  "0.1": 0.0159,
+  "0.25": 0.0201,
+  "0.5": 0.0414,
+  "0.75": 0.1111,
+  "0.9": 0.168
+ },
+ "kappa_peer_n": 27,
+ "kappa_nga": 0.017,
+ "kappa_peers": [
+  {
+   "iso3": "GNQ",
+   "kappa": 0.0019,
+   "start": 64.9
+  },
+  {
+   "iso3": "DJI",
+   "kappa": 0.0144,
+   "start": 53.9
+  },
+  {
+   "iso3": "HTI",
+   "kappa": 0.0148,
+   "start": 32.8
+  },
+  {
+   "iso3": "COG",
+   "kappa": 0.0166,
+   "start": 30.3
+  },
+  {
+   "iso3": "NGA",
+   "kappa": 0.017,
+   "start": 43.9
+  },
+  {
+   "iso3": "NAM",
+   "kappa": 0.0182,
+   "start": 36.5
+  },
+  {
+   "iso3": "ERI",
+   "kappa": 0.0197,
+   "start": 30.6
+  },
+  {
+   "iso3": "ZWE",
+   "kappa": 0.0206,
+   "start": 34.0
+  },
+  {
+   "iso3": "CIV",
+   "kappa": 0.0263,
+   "start": 49.9
+  },
+  {
+   "iso3": "CMR",
+   "kappa": 0.0312,
+   "start": 43.7
+  },
+  {
+   "iso3": "GMB",
+   "kappa": 0.0331,
+   "start": 31.9
+  },
+  {
+   "iso3": "STP",
+   "kappa": 0.0373,
+   "start": 52.3
+  },
+  {
+   "iso3": "MMR",
+   "kappa": 0.0404,
+   "start": 44.0
+  },
+  {
+   "iso3": "SEN",
+   "kappa": 0.0414,
+   "start": 37.8
+  },
+  {
+   "iso3": "YEM",
+   "kappa": 0.046,
+   "start": 50.4
+  },
+  {
+   "iso3": "FSM",
+   "kappa": 0.063,
+   "start": 48.2
+  },
+  {
+   "iso3": "GHA",
+   "kappa": 0.0724,
+   "start": 45.1
+  },
+  {
+   "iso3": "COM",
+   "kappa": 0.0819,
+   "start": 42.2
+  },
+  {
+   "iso3": "HND",
+   "kappa": 0.0901,
+   "start": 64.9
+  },
+  {
+   "iso3": "KIR",
+   "kappa": 0.1076,
+   "start": 57.3
+  },
+  {
+   "iso3": "NPL",
+   "kappa": 0.1146,
+   "start": 30.3
+  },
+  {
+   "iso3": "CPV",
+   "kappa": 0.1379,
+   "start": 59.2
+  },
+  {
+   "iso3": "LAO",
+   "kappa": 0.1439,
+   "start": 44.7
+  },
+  {
+   "iso3": "BOL",
+   "kappa": 0.1483,
+   "start": 67.8
+  },
+  {
+   "iso3": "IND",
+   "kappa": 0.1974,
+   "start": 61.5
+  },
+  {
+   "iso3": "BGD",
+   "kappa": 0.2184,
+   "start": 34.9
+  },
+  {
+   "iso3": "BTN",
+   "kappa": 0.2188,
+   "start": 38.5
+  }
+ ],
+ "gdp_pc_growth_nga": {
+  "mean_2001_2024": 2.14,
+  "sd": 3.86,
+  "mean_2015_2024": -1.0
+ },
+ "demand_pc_growth_nga": {
+  "mean_2001_2024": 1.1,
+  "sd": 11.06,
+  "mean_2015_2024": -1.36
+ },
+ "nigeria_start": {
+  "year": 2024,
+  "access_hist": {
+   "2019": 55.4,
+   "2020": 55.4,
+   "2021": 59.5,
+   "2022": 60.5,
+   "2023": 61.2,
+   "2024": 62.5
+  },
+  "gdp_pc_maddison_2022": 5083.77,
+  "wdi_bridge_ratio_2022_2024": 1.03119,
+  "gdp_pc": 5242.32,
+  "demand_pc": 151.539,
+  "demand_twh": 35.26,
+  "population": 232679482.0,
+  "pop_growth": 2.083
+ }
+}
