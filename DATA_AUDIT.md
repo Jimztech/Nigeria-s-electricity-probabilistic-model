@@ -57,9 +57,4 @@ No source gives household hours-of-supply across countries.
 - An 8-country logistic model of Outcome A would be fitted on about one real crossing (Morocco), which cannot identify any coefficient. A broader training panel is needed (all countries in WDI that were below 99% at some point since 2000), with the eight kept as the comparison set.
 - The broader panel can be pulled the same verified way. It has not been pulled yet because the choice of panel is the owner's decision.
 
-## F. Decisions pending (owner)
-
-1. Training panel: broad (recommended) vs 8 countries only.
-2. Label design: year-by-year transition model (recommended) vs fixed 10-year window.
-3. Outcome B: explicit scenario model with Afrobarometer as a labelled starting-point proxy (recommended) vs redefining B as the Afrobarometer "all of the time" share.
-4. Permitted dependencies in the Stanford final-project environment.
+## ----
